@@ -16,13 +16,13 @@
 
 ### Languages & Frameworks
 
-<img src="https://skillicons.dev/icons?i=cpp,python,typescript,js,react,tailwind,fastapi,django&perline=8" />
+<img src="https://skillicons.dev/icons?i=python,typescript,cpp,react,fastapi,flutter,dart,tailwind&perline=8" />
 
 <br />
 
 ### AI / ML
 
-[![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge\&logo=openai\&logoColor=white)](#)
+[![Google Gemini](https://img.shields.io/badge/Google_Gemini_API-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
 [![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6d28d9?style=for-the-badge)](#)
 
 <br />
@@ -57,15 +57,16 @@
 
 **🛰️ [OrbitalOps AI — Satellite Mission Operations Platform](https://github.com/SachiTiwari04/orbitalops-ai)**
 Full-stack mission operations platform for satellite telemetry monitoring, anomaly detection, predictive analysis, and mission simulation, built during a Def-Space internship at BSERC. React dashboards connected to FastAPI REST APIs and PostgreSQL, with a mission intelligence pipeline for trend analysis and recommendation generation.
-`React` `TypeScript` `FastAPI` `PostgreSQL`
+Includes a Gemini-backed structured diagnostic provider with JSON parsing and provider error handling.
+`Python` `TypeScript` `FastAPI` `React` `PostgreSQL` `Gemini API`
 
 **💰 [SmartCents — Personal Finance Assistant](https://github.com/SachiTiwari04/SmartCents)**
-Personal finance app combining expense tracking, real-time market data, and personalized financial guidance powered by the OpenAI API, with gamified savings features.
-`React` `Firebase` `OpenAI API` `Alpha Vantage API` `NewsAPI`
+Personal finance app combining expense tracking, real-time market data, and financial insights and gamified savings features.
+`Flutter` `Dart` `Riverpod` `Firebase`
 
 **🐄 [FarmGo — Smart Farm Management Platform](https://github.com/SachiTiwari04/FarmGO-App)**
-Farm management app for tracking livestock health, feeding, and vaccination records, featuring ML-based fecal analysis for early disease detection and an OpenAI-powered assistant for contextual farmer support.
-`Firebase` `Google Maps API` `OpenAI API`
+Farm management app for tracking livestock health, feeding, and vaccination records, featuring ML-based fecal analysis for early disease detection and a Gemini-powered assistant for contextual farmer support.
+`Flutter` `Firebase` `Google Maps API` `Gemini API`
 
 ---
 
